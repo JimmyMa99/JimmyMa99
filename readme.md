@@ -5,7 +5,8 @@
 - Master's degree in Control Science and Engineering, Northeastern University
 
 ### 👨‍💻 Work Experience
-- Algorithm Development Engineer at China Mobile Internet Company Limited
+- Jun. 2026 – Present Algorithm Development Engineer at [JD.com](https://JD.com)
+- Jun. 2024 – May 2026 Algorithm Development Engineer at China Mobile Internet Company Limited
 
 ### 🚀 About Me
 - 🔭 Focusing on algorithm development and engineering implementation
